@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+azure-ai-documentintelligence
+azure-core
+openai
+pydantic
+
+
